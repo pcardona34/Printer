@@ -1,0 +1,5 @@
+ApplicationDescription = "Gestionnaire de l'imprimante";
+ApplicationName = Imprimante;
+Copyright = "Copyright (c) 2026 - Applications Agnostep";
+CopyrightDescription = "Distribu\U00E9 sous la licence MIT";
+

@@ -1,0 +1,5 @@
+ApplicationDescription = "Printer Manager";
+ApplicationName = Printer;
+Copyright = "Copyright (c) 2026 - Agnostep Applications";
+CopyrightDescription = "Released under the MIT License";
+

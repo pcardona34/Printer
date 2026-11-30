@@ -1,0 +1,17 @@
+<gsmarkup>
+  
+  <objects>
+    <window title="Printer" id="printerWindow" delegate="#myDelegate">
+    
+      <view width="900" height="600">
+      
+      </view>
+    
+  </window>
+  </objects>
+  
+  <connectors>
+   <outlet source="#NSOwner" target="#printerWindow" key="printerWindow"/>
+  </connectors>
+  
+</gsmarkup>
